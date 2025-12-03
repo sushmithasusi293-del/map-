@@ -1,0 +1,7 @@
+.row{
+    display: flex;
+    
+}
+.card{
+    padding: 30px;
+}
